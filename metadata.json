@@ -1,0 +1,6 @@
+{
+  "name": "SafeRoute AI — Chikkaballapur",
+  "description": "AI-powered route risk analysis and safer route recommendations for Chikkaballapur, Karnataka.",
+  "requestFramePermissions": ["geolocation"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
